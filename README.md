@@ -5,10 +5,14 @@ Official Homebrew tap for [TesserGrid](https://github.com/TesserGrid/tessergrid-
 ## Install
 
 ```bash
-brew install --cask --no-quarantine tessergrid/tap/tessergrid
+brew install --cask tessergrid/tap/tessergrid
 ```
 
-> **Note:** Pre-built releases are currently ad-hoc signed rather than notarized with a paid Apple Developer ID, so `--no-quarantine` avoids macOS Gatekeeper blocking the first launch. After installing, launch **TesserGrid** and grant **Accessibility** permission in **System Settings → Privacy & Security → Accessibility**.
+> **First launch (Unsigned / Ad-Hoc Build):** Pre-built releases are currently ad-hoc signed rather than notarized with a paid Apple Developer ID. If macOS Gatekeeper blocks the first launch, either allow it in **System Settings → Privacy & Security → Open Anyway**, or run:
+> ```bash
+> xattr -cr /Applications/TesserGrid.app
+> ```
+> Then launch **TesserGrid** and grant **Accessibility** permission in **System Settings → Privacy & Security → Accessibility**.
 
 ## Upgrade
 
