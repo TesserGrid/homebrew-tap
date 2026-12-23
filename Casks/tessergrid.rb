@@ -1,6 +1,6 @@
 cask "tessergrid" do
-  version "0.1.5"
-  sha256 "112a9b1b210a6f05acd3eccfd574ef07cf7172eeac5ac2ad96f68b264070c80e"
+  version "0.1.6"
+  sha256 "c44d7c74652c37099fd034cbe01ab08e1b2c4a24f99b13052eab6acedfddada1"
 
   url "https://github.com/TesserGrid/tessergrid-macos/releases/download/v#{version}/TesserGrid-#{version}-macos-universal.zip"
   name "TesserGrid"
